@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import docx; print\\('python-docx available'\\)\")",
+      "Bash(python3 -c \"from docx import Document; print\\('docx ok'\\)\")",
+      "WebFetch(domain:skills.sh)",
+      "Bash(npx skills *)",
+      "Bash(flutter --version)",
+      "WebSearch",
+      "WebFetch(domain:pub.dev)",
+      "Bash(npx create-expo-app@latest litedo-app --template blank-typescript)",
+      "Bash(npx expo *)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx drizzle-kit *)",
+      "Bash(npm ls *)",
+      "Bash(node -e \"const j = require\\('jest-config'\\); console.log\\(Object.keys\\(j.defaults\\).filter\\(k => k.toLowerCase\\(\\).includes\\('setup'\\)\\)\\)\")",
+      "Bash(npx jest *)",
+      "Bash(claude *)",
+      "Bash(node -e \"const m = require\\('expo-file-system'\\); console.log\\(Object.keys\\(m\\)\\)\")",
+      "Bash(node *)"
+    ]
+  }
+}
